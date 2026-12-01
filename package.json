@@ -179,7 +179,7 @@
     "@types/node": "^22.0.0",
     "@types/vscode": "^1.96.0",
     "@vscode/codicons": "^0.0.45",
-    "@vscode/vsce": "^3.9.2",
+    "@vscode/vsce": "^4.1.1",
     "esbuild": "^0.28.1",
     "sharp": "^0.35.4",
     "svg2ttf": "^6.1.0",
